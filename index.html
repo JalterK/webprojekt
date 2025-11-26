@@ -1,0 +1,90 @@
+
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Evently (Einfach)</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-inner container">
+        <a class="brand" href="./index.html">Evently</a>
+        <nav class="nav" aria-label="Hauptnavigation">
+          <a href="./index.html" aria-current="page">Start</a>
+          <a href="./planner.html">Event-Planer</a>
+          <a href="./admin.html">Admin</a>
+          <a href="./login.html">Login</a>
+          <a href="./register.html" class="btn">Registrieren</a>
+        </nav>
+      </div>
+    </header>
+
+    <!--Können mit <section> noch mehr hinzufügen-->
+
+    <main class="container">
+      <section class="card" style="margin:16px 0">
+        <h1>Finde Turniere &amp; Events</h1>  
+
+        <!-- FORMULAR: Datum, Kategorie, Ort -->
+        <form class="form-row" aria-label="Suche">
+          <label>
+            <div>Datum</div>
+            <input class="input" type="date" />
+          </label>
+          <label>
+            <div>Kategorie</div>
+            <select class="select">
+              <option>Alle</option>
+              <option>League of Legends</option>
+              <option>Counter Strike 2</option>
+              <option>Valorant</option>
+              <option>Apex Legends</option>
+              <option>Rocket League</option>
+              <option>Rainbow 6 Siege</option>
+              <option>Minecraft</option>
+            </select>
+          </label>
+          <label>
+            <div>Ort / PLZ</div>
+            <input class="input" type="text" placeholder="Ort / PLZ" />
+          </label>
+          <div>
+            <!-- Buttons sind Links, damit kein echtes Absenden passiert -->
+            <a class="btn" href="#">Suchen</a>
+            <a class="btn outline" href="./planner.html">Event erstellen</a>
+          </div>
+        </form>
+      </section>
+
+<!--Müssen noch eine Funktion dafür machen -->
+
+      <section class="card" style="margin:16px 0">
+        <h2>Die nächsten Events</h2>
+        <table aria-label="Nächste Termine">
+          <thead>
+            <tr>
+              <th>Datum</th>
+              <th>Event</th>
+              <th>Ort</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>04.11.</td><td>City Cup</td><td>Wien</td><td>Anmeldung offen</td></tr>
+            <tr><td>12.11.</td><td>Herbst Open</td><td>Graz</td><td>Anmeldung offen</td></tr>
+            <tr><td>23.11.</td><td>Winter Series</td><td>Linz</td><td>Warteliste</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <!-- Fußbereich -->
+    <footer>
+      <div class="container">
+        <p>Elhad Misini, Walter Karapetyan</p>
+      </div>
+    </footer>
+  </body>
+</html>

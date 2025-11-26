@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Event-Planer – Evently (Einfach)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner container">
+      <a class="brand" href="./index.html">Evently</a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="./index.html">Start</a>
+        <a href="./planner.html" aria-current="page">Event-Planer</a>
+        <a href="./admin.html">Admin</a>
+        <a href="./login.html">Login</a>
+        <a href="./register.html" class="btn">Registrieren</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" style="margin:16px 0">
+      <h1>Event-Planer</h1>
+      <p>Felder anpassen, später Logik ergänzen.</p>
+
+      <form class="form-row" aria-label="Event erstellen">
+        <label><div>Titel</div><input class="input" type="text" placeholder="" /></label>
+
+        <div class="form-row" style="grid-template-columns: 1fr 1fr">
+          <label><div>Datum</div><input class="input" type="date" /></label>
+          <label><div>Ort</div><input class="input" type="text" placeholder="Wien" /></label>
+        </div>
+
+        <label><div>Spiel</div>
+          <select class="select"><option>Fußball</option><option>Schach</option><option>E-Sport</option></select>
+        </label>
+
+        <div class="form-row" style="grid-template-columns: 1fr 1fr">
+          <label><div>Anmeldeart</div>
+            <select class="select"><option>Einzel</option><option>Team</option></select>
+          </label>
+          <label><div>Max. Teilnehmer</div><input class="input" type="number" min="2" step="1" placeholder="32" /></label>
+        </div>
+
+        <label><div>Frist</div><input class="input" type="date" /></label>
+        <label><div>Beschreibung</div><textarea class="textarea" rows="4" placeholder=""></textarea></label>
+
+        <div>
+          <a class="btn" href="#">Speichern</a>
+          <a class="btn outline" href="#">Entwurf</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container"><p>Elhad Misini, Walter Karapetyan</p></div>
+  </footer>
+</body>
+</html>

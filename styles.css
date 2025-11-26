@@ -1,0 +1,103 @@
+
+:root{
+  --bg: #ffffff;       /* Seitenhintergrund */
+  --text: #1f2937;     /* Textfarbe (dunkel) */
+  --brand: #2563eb;    /* Hauptfarbe (blau) */
+  --gray: #e5e7eb;     /* helle Rahmen/Feldfarbe */
+}
+
+*{ box-sizing: border-box; }
+body{
+  margin:0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+/* 2) Ein einfacher, zentrierter Seitenrahmen */
+.container{
+  width: 100%;
+  max-width: 960px;     /* Seite wird nie breiter als 960px */
+  margin: 0 auto;       /* zentriert */
+  padding: 0 16px;      /* kleiner Rand links/rechts */
+}
+
+/* 3) Kopfbereich mit Navigation */
+header{
+  border-bottom: 1px solid var(--gray);
+  background: #f8fafc;
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content: space-between;
+  padding: 12px 0;
+}
+.brand{
+  font-weight: 700;
+  color: var(--brand);
+  text-decoration: none;   /* Link ohne Unterstreichung */
+}
+
+/* Navigation als einfache Liste nebeneinander */
+.nav{
+  display:flex;
+  gap: 12px;
+  flex-wrap: wrap; /* sorgt dafür, dass Links auf kleinen Bildschirmen umbrechen */
+}
+.nav a{
+  text-decoration: none;
+  color: var(--text);
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+.nav a[aria-current="page"],
+.nav a:hover{
+  background: var(--gray);
+}
+
+/* 4) Buttons (Links, die wie Buttons aussehen) */
+.btn{
+  display:inline-block;
+  padding: 8px 12px;
+  border: 1px solid var(--brand);
+  background: var(--brand);
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.btn.outline{
+  background: transparent;
+  color: var(--brand);
+}
+
+/* 5) Karten als helle Boxen für Inhalt */
+.card{
+  border: 1px solid var(--gray);
+  border-radius: 8px;
+  padding: 16px;
+  background: #fff;
+}
+
+/* 6) Formulare: einfache, einheitliche Felder */
+.input, .select, .textarea{
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--gray);
+  border-radius: 6px;
+  font: inherit; /* übernimmt Schrift aus body */
+}
+.form-row{ /* einfache Grid-Reihe */
+  display:grid;
+  gap: 12px;
+}
+
+/* 7) Tabelle für Ergebnisse/Listen */
+table{ width: 100%; border-collapse: collapse; }
+th, td{ border-bottom: 1px solid var(--gray); padding: 8px; text-align: left }
+th{ background: #f8fafc; }
+
+/* 8) Fußbereich */
+footer{ border-top: 1px solid var(--gray); margin-top: 32px; padding: 16px 0; color: #6b7280 }

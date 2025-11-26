@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registrieren</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header>
+    <div class="header-inner container">
+      <a class="brand" href="./index.html">Evently</a>
+      <nav class="nav" aria-label="Hauptnavigation">
+        <a href="./index.html">Start</a>
+        <a href="./planner.html">Event-Planer</a>
+        <a href="./admin.html">Admin</a>
+        <a href="./login.html">Login</a>
+        <a href="./register.html" class="btn" aria-current="page">Registrieren</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card" style="margin:16px 0; max-width:520px">
+      <h1>Registrieren</h1>
+      <form class="form-row" aria-label="Registrierung">
+        <label><div>Name</div><input class="input" type="text" placeholder="Max Mustermann" required /></label>
+        <label><div>E-Mail</div><input class="input" type="email" placeholder="name@example.com" required /></label>
+        <label><div>Rolle</div><select class="select"><option>Teilnehmer</option><option>Organisator</option></select></label>
+        <label><div>Passwort</div><input class="input" type="password" required /></label>
+        <label><div>Passwort bestätigen</div><input class="input" type="password" required /></label>
+        <div><a class="btn" href="#">Konto anlegen</a> <a class="btn outline" href="./login.html">Schon registriert?</a></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container"><p>Elhad Misini, Walter Karapetyan</p></div>
+  </footer>
+</body>
+</html>
